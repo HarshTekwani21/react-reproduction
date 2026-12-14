@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "react-reproduction"
+version = "0.1.0"
+description = "ReAct paper reproduction: Thought-Action-Observation agent loop with tools (stdlib)"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+react-reproduction = "react_reproduction.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["react_reproduction*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

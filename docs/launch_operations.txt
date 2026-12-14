@@ -1,0 +1,9 @@
+Launch Operations Handbook (original demo document)
+
+The standard launch review window is 14 days. During this window the
+flight team re-checks the vehicle, confirms range paperwork, and holds a
+go/no-go poll. If high winds are forecast the window may be extended by
+a further 3 days, but extensions require a new poll.
+
+Key numbers used by the demo tasks in this project appear in this file:
+the review window is measured in days, not hours.

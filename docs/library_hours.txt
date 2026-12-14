@@ -1,0 +1,7 @@
+Community Library Hours (original demo document)
+
+The community library opens at 9 in the morning and closes at 18 in the
+evening on weekdays. On Saturdays it opens at 10 and closes at 14. The
+reading room can be booked for two-hour slots, and late returns incur a
+small fee per day. This file is a distractor document for the search
+demo: it is not needed for the launch or battery tasks.

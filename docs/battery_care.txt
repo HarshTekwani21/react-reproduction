@@ -1,0 +1,10 @@
+Portable Battery Care Notes (original demo document)
+
+A lithium battery pack should receive a full reconditioning cycle every
+90 days when in storage. Between reconditionings, keep the charge between
+40 and 60 percent, avoid full discharges, and store the pack away from
+heat. A reconditioning cycle means one slow charge followed by a slow
+discharge and a top-up charge.
+
+Key numbers used by the demo tasks in this project appear in this file:
+the storage reconditioning interval is 90 days.
