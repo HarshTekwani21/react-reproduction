@@ -1,5 +1,18 @@
 # ReAct Reproduction (original code)
 
+[![CI](https://github.com/HarshTekwani21/react-reproduction/actions/workflows/ci.yml/badge.svg)](https://github.com/HarshTekwani21/react-reproduction/actions/workflows/ci.yml) [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/downloads/) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
+## Install
+
+Python 3.10+, standard library only (no runtime dependencies). Clone and run:
+
+```bash
+python -m pytest -q    # 8 tests
+python main.py         # run both demo tasks, traces -> outputs/react_trace.json
+```
+
+Optional dev tools: `pip install pytest ruff`.
+
 ## Paper
 - **Title:** ReAct: Synergizing Reasoning and Acting in Language Models
 - **Authors:** Shunyu Yao, Jeffrey Zhao, Dian Yu, Nan Du, Izhak Shafran, Karthik Narasimhan, Yuan Cao

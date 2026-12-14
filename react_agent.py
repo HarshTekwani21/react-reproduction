@@ -23,9 +23,6 @@ class MaxStepsExceeded(RuntimeError):
     pass
 
 
-ACTION_RE = re.compile(r"Action:\s*([A-Za-z_][\w]*)\((.*)\)\s*$", re.DOTALL)
-
-
 def parse_policy_text(text):
     """Parse one policy block into (thought, action, final_answer)."""
     thought, action, final = "", None, None
@@ -35,8 +32,6 @@ def parse_policy_text(text):
             thought = stripped[len("Thought:"):].strip()
         elif stripped.startswith("Action:"):
             body = stripped[len("Action:"):].strip()
-            m = ACTION_RE.match("Action: " + body) if body else None
-            # ACTION_RE expects the prefix; simpler direct parse:
             m2 = re.match(r"([A-Za-z_][\w]*)\((.*)\)\s*$", body, re.DOTALL)
             if m2:
                 action = (m2.group(1), m2.group(2).strip())

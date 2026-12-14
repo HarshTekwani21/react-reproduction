@@ -10,7 +10,7 @@ import os
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from react_agent import OfflineScriptedPolicy, run_react, get_policy  # noqa: E402
+from react_agent import OfflineScriptedPolicy, get_policy, run_react  # noqa: E402
 from tools import build_registry  # noqa: E402
 
 TASKS = [

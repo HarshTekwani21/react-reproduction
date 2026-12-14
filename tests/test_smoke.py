@@ -4,7 +4,10 @@ import unittest
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 from react_agent import (  # noqa: E402
-    MaxStepsExceeded, OfflineScriptedPolicy, parse_policy_text, run_react,
+    MaxStepsExceeded,
+    OfflineScriptedPolicy,
+    parse_policy_text,
+    run_react,
 )
 from tools import build_registry, safe_calculate  # noqa: E402
 
